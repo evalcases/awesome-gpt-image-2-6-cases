@@ -1,0 +1,34 @@
+<a href="https://www.evalcases.com/models/gpt-image-2-6"><img src="assets/banner.png" width="100%" alt="GPT Image 2.6 examples &amp; prompts on EvalCases"></a>
+
+# Awesome GPT Image 2.6 cases: examples & prompts
+
+The best real-world GPT Image 2.6 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
+
+**Vendor:** OpenAI  
+**Released:** 2026-11-03  
+**On EvalCases:** https://www.evalcases.com/models/gpt-image-2-6
+
+## Comparisons (6)
+
+GPT Image 2.6 side by side with other models. Each comparison also appears in the other models' repos.
+
+<table>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541"><img src="assets/thumbs/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541.jpg" width="200" alt="Arena first output: Nano Banana 3 vs GPT Image 2.6"></a><br><a href="comparisons/timjayas-nano-banana-3-vs-gpt-arena-2130201941829689541.md">Arena first output: Nano Banana 3 vs GPT Image 2.6</a> · 👍 300</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/luminabench-nano-banana-3-vs-gpt-2130346171570814993"><img src="assets/thumbs/luminabench-nano-banana-3-vs-gpt-2130346171570814993.jpg" width="200" alt="Nano Banana 3 vs GPT Image 2.6 same prompt"></a><br><a href="comparisons/luminabench-nano-banana-3-vs-gpt-2130346171570814993.md">Nano Banana 3 vs GPT Image 2.6 same prompt</a> · 👍 276</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-photo9-2130477068794347599"><img src="assets/thumbs/halukik-nano-banana-3-vs-gpt-photo9-2130477068794347599.jpg" width="200" alt="Nine photo pairs: Nano Banana 3 vs ChatGPT Images 2.6"></a><br><a href="comparisons/halukik-nano-banana-3-vs-gpt-photo9-2130477068794347599.md">Nine photo pairs: Nano Banana 3 vs ChatGPT Images 2.6</a> · 👍 61</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220"><img src="assets/thumbs/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220.jpg" width="200" alt="Cafe snap: Nano Banana 3 vs ChatGPT Images 2.6"></a><br><a href="comparisons/halukik-nano-banana-3-vs-gpt-cafe-snap-2130448042172289220.md">Cafe snap: Nano Banana 3 vs ChatGPT Images 2.6</a> · 👍 44</td>
+</tr>
+<tr>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-cafe-banner-2130445605722112090"><img src="assets/thumbs/halukik-nano-banana-3-vs-gpt-cafe-banner-2130445605722112090.jpg" width="200" alt="Cafe banner: Nano Banana 3 vs ChatGPT Images 2.6"></a><br><a href="comparisons/halukik-nano-banana-3-vs-gpt-cafe-banner-2130445605722112090.md">Cafe banner: Nano Banana 3 vs ChatGPT Images 2.6</a> · 👍 35</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/novaxcode-nano-banana-3-vs-gpt-2130377846258593982"><img src="assets/thumbs/novaxcode-nano-banana-3-vs-gpt-2130377846258593982.jpg" width="200" alt="GPT Image 2.6 vs Nano Banana 3 realism grid"></a><br><a href="comparisons/novaxcode-nano-banana-3-vs-gpt-2130377846258593982.md">GPT Image 2.6 vs Nano Banana 3 realism grid</a> · 👍 60</td>
+</tr>
+</table>
+
+## What gets in
+
+Only good cases: ones EvalCases marked amazing or featured, or whose original post earned at least 100 points (likes + 2 × bookmarks).
+
+## Credit and removal
+
+Prompts and outputs belong to their original authors; every file names the author and links the original post. If you are the author and want a case removed, [open an issue](https://github.com/evalcases/awesome-gpt-image-2-6-cases/issues/new).
