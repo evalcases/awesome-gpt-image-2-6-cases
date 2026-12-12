@@ -8,7 +8,7 @@ The best real-world GPT Image 2.6 outputs people posted, picked by [EvalCases](h
 **Released:** 2026-11-03  
 **On EvalCases:** https://www.evalcases.com/models/gpt-image-2-6
 
-## Comparisons (6)
+## Comparisons (7)
 
 GPT Image 2.6 side by side with other models. Each comparison also appears in the other models' repos.
 
@@ -21,6 +21,7 @@ GPT Image 2.6 side by side with other models. Each comparison also appears in th
 </tr>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/halukik-nano-banana-3-vs-gpt-cafe-banner-2130445605722112090"><img src="assets/thumbs/halukik-nano-banana-3-vs-gpt-cafe-banner-2130445605722112090.jpg" width="200" alt="Cafe banner: Nano Banana 3 vs ChatGPT Images 2.6"></a><br><a href="comparisons/halukik-nano-banana-3-vs-gpt-cafe-banner-2130445605722112090.md">Cafe banner: Nano Banana 3 vs ChatGPT Images 2.6</a> · 👍 35</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/shota7180-cmp-154886"><img src="assets/thumbs/shota7180-cmp-154886.jpg" width="200" alt="Googleの新モデル「Nano Banana 3」と、「ChatGPT Images 2.6」で、同じ指示で画像生成を比較しました。"></a><br><a href="comparisons/shota7180-cmp-154886.md">Googleの新モデル「Nano Banana 3」と、「ChatGPT Images 2.6」で、同じ指示で画像生成を比較しました。</a> · 👍 35</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/novaxcode-nano-banana-3-vs-gpt-2130377846258593982"><img src="assets/thumbs/novaxcode-nano-banana-3-vs-gpt-2130377846258593982.jpg" width="200" alt="GPT Image 2.6 vs Nano Banana 3 realism grid"></a><br><a href="comparisons/novaxcode-nano-banana-3-vs-gpt-2130377846258593982.md">GPT Image 2.6 vs Nano Banana 3 realism grid</a> · 👍 60</td>
 </tr>
 </table>
