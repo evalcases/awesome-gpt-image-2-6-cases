@@ -5,7 +5,7 @@
 The best real-world GPT Image 2.6 outputs people posted, picked by [EvalCases](https://www.evalcases.com). Click a preview to watch or run the case on evalcases.com; click a title for its context, prompt (when the author shared it) and output.
 
 **Vendor:** OpenAI  
-**Released:** 2026-11-04  
+**Released:** 2026-11-03  
 **On EvalCases:** https://www.evalcases.com/models/gpt-image-2-6
 
 ## Cases (1)
