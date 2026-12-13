@@ -12,7 +12,7 @@ The best real-world GPT Image 2.6 outputs people posted, picked by [EvalCases](h
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/just-sharon7-gpt-image-2-6-split-panel-posters"><img src="assets/thumbs/just-sharon7-gpt-image-2-6-split-panel-posters.jpg" width="200" alt="Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art"></a><br><a href="cases/just-sharon7-gpt-image-2-6-split-panel-posters.md">Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art</a> · 👍 184</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/just-sharon7-gpt-image-2-6-split-panel-posters"><img src="assets/thumbs/just-sharon7-gpt-image-2-6-split-panel-posters.jpg" width="200" alt="Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art"></a><br><a href="cases/just-sharon7-gpt-image-2-6-split-panel-posters.md">Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art</a> · 👍 190</td>
 </tr>
 </table>
 
