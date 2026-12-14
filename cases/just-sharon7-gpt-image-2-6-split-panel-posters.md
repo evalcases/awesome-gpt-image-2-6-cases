@@ -9,7 +9,7 @@ Four editorial posters, each pairing a photo on top with a paper-cut diorama ver
 | Model | [GPT Image 2.6](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@Just_sharon7](https://x.com/Just_sharon7) |
-| Original post | 24k views · 190 likes · 21 reposts · 15 bookmarks · 52 replies (as of 2026-12-13) |
+| Original post | 25k views · 188 likes · 20 reposts · 16 bookmarks · 52 replies (as of 2026-12-14) |
 
 ## Output
 

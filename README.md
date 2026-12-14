@@ -12,7 +12,7 @@ The best real-world GPT Image 2.6 outputs people posted, picked by [EvalCases](h
 
 <table>
 <tr>
-<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/just-sharon7-gpt-image-2-6-split-panel-posters"><img src="assets/thumbs/just-sharon7-gpt-image-2-6-split-panel-posters.jpg" width="200" alt="Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art"></a><br><a href="cases/just-sharon7-gpt-image-2-6-split-panel-posters.md">Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art</a> · 👍 190</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/just-sharon7-gpt-image-2-6-split-panel-posters"><img src="assets/thumbs/just-sharon7-gpt-image-2-6-split-panel-posters.jpg" width="200" alt="Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art"></a><br><a href="cases/just-sharon7-gpt-image-2-6-split-panel-posters.md">Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art</a> · 👍 188</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mountain-vibes-photo-to-flat-cartoon-poster"><img src="assets/thumbs/mountain-vibes-photo-to-flat-cartoon-poster.jpg" width="200" alt="Mountain Photo Redrawn as a Flat Cartoon Split Poster"></a><br><a href="cases/mountain-vibes-photo-to-flat-cartoon-poster.md">Mountain Photo Redrawn as a Flat Cartoon Split Poster</a> · 👍 61</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pastel-uniform-maruko-illustration"><img src="assets/thumbs/pastel-uniform-maruko-illustration.jpg" width="200" alt="Pastel School-Uniform Girl Illustration"></a><br><a href="cases/pastel-uniform-maruko-illustration.md">Pastel School-Uniform Girl Illustration</a> · 👍 53</td>
 </tr>
