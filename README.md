@@ -8,11 +8,12 @@ The best real-world GPT Image 2.6 outputs people posted, picked by [EvalCases](h
 **Released:** 2026-11-03  
 **On EvalCases:** https://www.evalcases.com/models/gpt-image-2-6
 
-## Cases (1)
+## Cases (2)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/just-sharon7-gpt-image-2-6-split-panel-posters"><img src="assets/thumbs/just-sharon7-gpt-image-2-6-split-panel-posters.jpg" width="200" alt="Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art"></a><br><a href="cases/just-sharon7-gpt-image-2-6-split-panel-posters.md">Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art</a> · 👍 190</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mountain-vibes-photo-to-flat-cartoon-poster"><img src="assets/thumbs/mountain-vibes-photo-to-flat-cartoon-poster.jpg" width="200" alt="Mountain Photo Redrawn as a Flat Cartoon Split Poster"></a><br><a href="cases/mountain-vibes-photo-to-flat-cartoon-poster.md">Mountain Photo Redrawn as a Flat Cartoon Split Poster</a> · 👍 61</td>
 </tr>
 </table>
 
