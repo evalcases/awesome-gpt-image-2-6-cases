@@ -9,7 +9,7 @@ Four vertical posters combining photos of people with large handwritten Chinese 
 | Model | [GPT Image 2.6](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@MrLarus](https://x.com/MrLarus) |
-| Original post | 5.5k views · 80 likes · 13 reposts · 52 bookmarks · 6 replies (as of 2026-12-15) |
+| Original post | 6.1k views · 81 likes · 13 reposts · 55 bookmarks · 6 replies (as of 2026-12-16) |
 
 ## Output
 
