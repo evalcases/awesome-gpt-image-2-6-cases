@@ -9,7 +9,7 @@ A split poster with the original photo of a woman among mountain flowers on top 
 | Model | [GPT Image 2.6](../README.md) |
 | Category | [image-design-typography](https://www.evalcases.com/categories/image-design-typography) |
 | Author | [@Ziha_ai](https://x.com/Ziha_ai) |
-| Original post | 2.2k views · 66 likes · 9 reposts · 30 bookmarks · 16 replies (as of 2026-12-16) |
+| Original post | 2.2k views · 66 likes · 9 reposts · 30 bookmarks · 16 replies (as of 2026-12-17) |
 
 ## Prompt
 
