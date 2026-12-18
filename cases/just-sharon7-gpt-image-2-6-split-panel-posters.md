@@ -11,6 +11,23 @@ Four editorial posters, each pairing a photo on top with a paper-cut diorama ver
 | Author | [@Just_sharon7](https://x.com/Just_sharon7) |
 | Original post | 25k views · 180 likes · 19 reposts · 16 bookmarks · 52 replies (as of 2026-12-18) |
 
+## Prompt
+
+```text
+Create a premium 3:4 vertical split-panel editorial art poster featuring [HERO SUBJECT], using [PRIMARY COLOR], [SECONDARY COLOR] and [ACCENT COLOR] as the dominant palette.
+Upper panel — Photographic reality (50%)
+Display the original reference photograph, preserving the subject's identity, outfit, pose, proportions, accessories and distinctive visual features. Use realistic textures, soft natural lighting, balanced composition and premium editorial photography.
+Lower panel — Artistic reinterpretation (50%)
+Reimagine the same subject as an intricate handcrafted 3D paper-cut diorama inside an organic scalloped window. Surround the subject with layered paper sculptures inspired by [ENVIRONMENT OR THEME].
+Preserve recognizable details, colors and silhouette. Use curved paper edges, realistic paper thickness, tactile textures, overlapping layers and delicate ambient shadows.
+Graphic design details
+Use a warm ivory textured paper background, thin circular construction lines, geometric registration marks, miniature illustrated icons representing the subject, small color swatches, subtle botanical motifs and restrained vintage serif typography.
+Add a small title reading [TITLE] and edition number [EDITION NUMBER].
+Maintain a cohesive visual relationship between both panels.
+Mood: [EMOTIONAL TONE]. Premium contemporary editorial design, handcrafted paper engineering, sophisticated art direction, museum-quality collectible print.
+Negative prompt: No watermarks, random text, distorted anatomy, unnecessary objects or cluttered composition.
+```
+
 ## Output
 
 [![Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art](https://files.evalcases.com/cases/just-sharon7-gpt-image-2-6-split-panel-posters/x-image-7dbab1d3a8a3.jpg)](https://www.evalcases.com/cases/just-sharon7-gpt-image-2-6-split-panel-posters)
