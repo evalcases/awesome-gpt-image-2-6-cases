@@ -8,13 +8,16 @@ The best real-world GPT Image 2.6 outputs people posted, picked by [EvalCases](h
 **Released:** 2026-11-04  
 **On EvalCases:** https://www.evalcases.com/models/gpt-image-2-6
 
-## Cases (4)
+## Cases (5)
 
 <table>
 <tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/just-sharon7-gpt-image-2-6-split-panel-posters"><img src="assets/thumbs/just-sharon7-gpt-image-2-6-split-panel-posters.jpg" width="200" alt="Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art"></a><br><a href="cases/just-sharon7-gpt-image-2-6-split-panel-posters.md">Split-Panel Editorial Posters Mixing Photo and Paper-Cut Art</a> · 👍 177</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/handwritten-typography-emotion-posters"><img src="assets/thumbs/handwritten-typography-emotion-posters.jpg" width="200" alt="Emotion posters with wild handwritten Chinese typography"></a><br><a href="cases/handwritten-typography-emotion-posters.md">Emotion posters with wild handwritten Chinese typography</a> · 👍 83</td>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/mountain-vibes-photo-to-flat-cartoon-poster"><img src="assets/thumbs/mountain-vibes-photo-to-flat-cartoon-poster.jpg" width="200" alt="Mountain Photo Redrawn as a Flat Cartoon Split Poster"></a><br><a href="cases/mountain-vibes-photo-to-flat-cartoon-poster.md">Mountain Photo Redrawn as a Flat Cartoon Split Poster</a> · 👍 68</td>
+<td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/festive-christmas-portrait-gpt-image-2-6"><img src="assets/thumbs/festive-christmas-portrait-gpt-image-2-6.jpg" width="200" alt="Festive Christmas Portrait with Bunny-Ear Hat and Red Apple"></a><br><a href="cases/festive-christmas-portrait-gpt-image-2-6.md">Festive Christmas Portrait with Bunny-Ear Hat and Red Apple</a> · 👍 72</td>
+</tr>
+<tr>
 <td align="center" valign="top" width="25%"><a href="https://www.evalcases.com/cases/pastel-uniform-maruko-illustration"><img src="assets/thumbs/pastel-uniform-maruko-illustration.jpg" width="200" alt="Pastel School-Uniform Girl Illustration"></a><br><a href="cases/pastel-uniform-maruko-illustration.md">Pastel School-Uniform Girl Illustration</a> · 👍 57</td>
 </tr>
 </table>
