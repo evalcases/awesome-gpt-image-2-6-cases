@@ -9,7 +9,7 @@ A photorealistic festive portrait of a blonde woman in a red knit sweater dress 
 | Model | [GPT Image 2.6](../README.md) |
 | Category | [image-portrait-fashion](https://www.evalcases.com/categories/image-portrait-fashion) |
 | Author | [@mehvishs25](https://x.com/mehvishs25) |
-| Original post | 3k views · 72 likes · 6 reposts · 29 bookmarks · 19 replies (as of 2026-12-24) |
+| Original post | 3.2k views · 73 likes · 6 reposts · 29 bookmarks · 19 replies (as of 2026-12-25) |
 
 ## Prompt
 
